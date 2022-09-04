@@ -1,7 +1,7 @@
 # Add a new type in MobilityDB-JDBC
 
 ***
-MobilityDB-JDBC currently supports the MobilityDB types:
+MobilityDB-JDBC as of September 2022 supports the MobilityDB types:
 * **Time Types**
   * Period
   * PeriodSet
